@@ -31,5 +31,3 @@ Python · Pandas · NumPy · Matplotlib · Seaborn · Scikit-learn · Google Col
 
 ## Conclusion
 This project provided insights into Amazon product pricing, discount strategies, customer ratings and review patterns. The findings can help understand customer preferences and identify opportunities for improving product offerings.
-
-**Note:** The dataset contains product listings and review information, not actual sales transactions. Sales and revenue were not analysed.
