@@ -1,4 +1,4 @@
-# Amazon Product Reviews – EDA
+# Amazon Product Reviews & Pricing Analysis – EDA 
 
 ## Overview
 An Exploratory Data Analysis project on Amazon product listings and customer reviews to understand pricing patterns, discounts, product ratings and customer engagement.
